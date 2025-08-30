@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SolCal ☀️ - Solar Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>SolCal ☀️</h1>
+        <p>Smart Solar Calculator</p>
+
+        <form id="solarForm">
+            <label>Daily Energy Use (kWh):</label>
+            <input type="number" id="dailyUse" required>
+
+            <label>Solar Panel Wattage (W):</label>
+            <input type="number" id="panelWattage" required>
+
+            <label>Sunlight Hours per Day:</label>
+            <input type="number" id="sunHours" required>
+
+            <label>System Cost ($):</label>
+            <input type="number" id="systemCost" required>
+
+            <label>Electricity Rate ($/kWh):</label>
+            <input type="number" id="rate" required>
+
+            <button type="submit">Calculate</button>
+        </form>
+
+        <div id="results"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
